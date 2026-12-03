@@ -161,6 +161,7 @@ UPROGS=\
 	$U/_schedulertest\
 	$U/_fstest\
 	$U/_mv\
+	$U/_renametest\
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)
